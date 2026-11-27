@@ -6,7 +6,6 @@ struct ContentView: View {
     var body: some View {
         TextEditor(text: $document.text)
             .font(.body)
-            .frame(minWidth: 400, minHeight: 300)
     }
 }
 
